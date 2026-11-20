@@ -1,244 +1,148 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Chatstar - Live Video & Global Social</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChatStar | Meet new people and chat by text or video</title>
   <meta name="description"
-    content="Chatstar is a global social platform that helps you connect with friends worldwide through live video and shared moments.">
-  <meta name="theme-color" content="#6366F1">
+    content="Meet new people around the world on ChatStar. Explore profiles, try a random match, and chat by text or video.">
+  <meta name="theme-color" content="#170e2c">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ChatStar | Meet new people">
+  <meta property="og:description" content="Explore profiles, try a random match, and chat by text or video.">
+  <meta property="og:image" content="https://chatstarapp.xyz/static/picture/app/feature-graphic.webp">
   <link rel="icon" type="image/webp" href="static/picture/logo.webp">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
 </head>
 
 <body>
-  <script src="https://trtc.io/knocket-sdk/sdk.js?identifier=e0812a94a2105cbafa&v=1791596365273" async></script>
-  <header class="site-header" id="siteHeader">
-    <div class="container nav-wrap">
-      <a class="brand" href="index.html" aria-label="Chatstar home">
-        <img src="static/picture/logo.webp" alt="Chatstar logo" width="512" height="512">
-        <span class="brand-name">Chatstar</span>
-      </a>
-      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
-        <ul>
-          <li><a class="active" href="index.html">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="privacy_policy.html">Privacy Policy</a></li>
-          <li><a href="registration.html">Registration Agreement</a></li>
-          <li><a href="child_safety.html">Child Safety Policy</a></li>
-        </ul>
-        <a class="btn btn-primary nav-cta" href="#download">Download</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><img src="static/picture/logo.webp" width="40" height="40" alt="">ChatStar</a>
+      <nav aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#about">Safety</a>
+        <a class="nav-download" href="#download">Get the app</a>
       </nav>
-      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
     </div>
   </header>
 
-  <main>
-
-    <!-- Hero -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <span class="hero-badge">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path
-                d="M12 2c1.4 5.8 3.8 8.2 9.6 9.6-5.8 1.4-8.2 3.8-9.6 9.6-1.4-5.8-3.8-8.2-9.6-9.6C8.2 10.2 10.6 7.8 12 2Z" />
-            </svg>
-            Global Social Platform
-          </span>
-          <h1>Live Video &amp;<br><span class="grad-text">Global Social</span></h1>
-          <p class="hero-sub">Connect with global friends through live video and shared moments.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#download">Download App</a>
-            <a class="btn btn-outline" href="#features">Explore Features</a>
-          </div>
-          <div class="hero-stats">
-            <div class="stat"><b>10M+</b><span>Users worldwide</span></div>
-            <div class="stat"><b>150+</b><span>Countries &amp; regions</span></div>
-            <div class="stat"><b>4.8</b><span>Average rating</span></div>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title">Meet new people.<br><span>Chat by text or video.</span></h1>
+          <p>Discover people around the world, find a random match in one tap, and start a conversation your way.</p>
+          <div class="actions">
+            <a class="button button-primary" href="#features">Explore the app <span aria-hidden="true">↘</span></a>
+            <a class="button button-secondary" href="#preview">Watch the preview <span aria-hidden="true">▶</span></a>
           </div>
         </div>
-        <div class="hero-media reveal">
-          <!-- TODO: 替换主视觉图（当前为占位图：static/picture/hero-photo.svg，建议 1440x1120 JPG/PNG/WebP） -->
-          <img src="static/picture/hero-photo.svg" alt="Chatstar live video chat preview" width="720" height="560">
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit"></div>
+          <span class="spark spark-top">✦</span><span class="spark spark-bottom">✦</span>
+          <img class="hero-phone hero-phone-back" src="static/picture/app/match.webp" width="600" height="1222" alt="">
+          <img class="hero-phone hero-phone-front" src="static/picture/app/explore.webp" width="600" height="1222"
+            alt="" fetchpriority="high">
         </div>
       </div>
     </section>
 
-    <!-- Features -->
-    <section class="features section" id="features">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">Features</span>
-          <h2>Everything you need to feel close</h2>
-          <p>From instant connections to shared moments, Chatstar brings the whole world to your screen.</p>
-        </div>
-        <div class="feature-grid">
-          <article class="feature-card reveal">
-            <div class="feature-media">
-              <!-- TODO: 替换功能配图（当前为占位图：static/picture/feature-connect.svg） -->
-              <img src="static/picture/feature-connect.svg" alt="Connect with people around the world" width="400"
-                height="300">
-            </div>
-            <div class="feature-body">
-              <span class="feature-tag">Connect</span>
-              <h3>Meet the world</h3>
-              <p>Discover and match with interesting people from every corner of the globe, anytime, anywhere.</p>
-            </div>
-          </article>
-          <article class="feature-card reveal">
-            <div class="feature-media">
-              <!-- TODO: 替换功能配图（当前为占位图：static/picture/feature-video.svg） -->
-              <img src="static/picture/feature-video.svg" alt="Smooth live video chat" width="400" height="300">
-            </div>
-            <div class="feature-body">
-              <span class="feature-tag">Video</span>
-              <h3>Smooth live chat</h3>
-              <p>High-quality one-on-one live video with smart matching and low-latency connections.</p>
-            </div>
-          </article>
-          <article class="feature-card reveal">
-            <div class="feature-media">
-              <!-- TODO: 替换功能配图（当前为占位图：static/picture/feature-moments.svg） -->
-              <img src="static/picture/feature-moments.svg" alt="Share your day with moments" width="400" height="300">
-            </div>
-            <div class="feature-body">
-              <span class="feature-tag">Moments</span>
-              <h3>Share your day</h3>
-              <p>Post photos and short videos to share your life with friends and followers.</p>
-            </div>
-          </article>
-          <article class="feature-card reveal">
-            <div class="feature-media">
-              <!-- TODO: 替换功能配图（当前为占位图：static/picture/feature-discover.svg） -->
-              <img src="static/picture/feature-discover.svg" alt="Discover inspiring stories" width="400" height="300">
-            </div>
-            <div class="feature-body">
-              <span class="feature-tag">Discover</span>
-              <h3>Inspiring stories</h3>
-              <p>Explore trending topics and inspiring stories from a vibrant global community.</p>
-            </div>
-          </article>
-        </div>
+    <section class="section wrap" id="features" aria-labelledby="features-title">
+      <div class="section-heading">
+        <h2 id="features-title">Find your way to connect.</h2>
+        <p>Browse first, try a quick match, or pick up a conversation in Chat.</p>
       </div>
-    </section>
-
-    <!-- About -->
-    <section class="about section" id="about">
-      <div class="container about-grid">
-        <div class="about-media reveal">
-          <!-- TODO: 替换 About 配图（当前为占位图：static/picture/about.svg，建议 1200x900） -->
-          <img src="static/picture/about.svg" alt="The Chatstar global community" width="800" height="600">
-        </div>
-        <div class="about-copy reveal">
-          <span class="eyebrow">About Us</span>
-          <h2>Real people, real conversations</h2>
-          <p>Chatstar is a vibrant global social platform designed to help you build sincere, high-quality connections
-            through real-time video and life sharing. We believe in the power of authentic communication, moving beyond
-            simple profiles to real human experiences.</p>
-          <ul class="about-list">
-            <li>
-              <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5"
-                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M4 12.5l5 5L20 6.5" />
-                </svg></span>
-              <div>
-                <b>Global community</b>
-                <p>Millions of users across 150+ countries and regions.</p>
-              </div>
-            </li>
-            <li>
-              <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5"
-                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M4 12.5l5 5L20 6.5" />
-                </svg></span>
-              <div>
-                <b>Safety first</b>
-                <p>24/7 moderation, reporting and blocking to keep the community safe.</p>
-              </div>
-            </li>
-            <li>
-              <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5"
-                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M4 12.5l5 5L20 6.5" />
-                </svg></span>
-              <div>
-                <b>Authentic connection</b>
-                <p>Face-to-face video that brings real emotion back to social networking.</p>
-              </div>
-            </li>
-          </ul>
-          <a class="btn btn-primary" href="#download">Join Chatstar Today</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Download -->
-    <section class="download" id="download">
-      <div class="container">
-        <div class="download-inner reveal">
-          <div class="download-copy">
-            <h2>Ready to meet the world?</h2>
-            <p>Download Chatstar and start your first live video chat today.</p>
+      <div class="feature-grid">
+        <article class="feature explore">
+          <div class="feature-visual"><img src="static/picture/app/explore.webp" width="600" height="1222"
+              loading="lazy" decoding="async" alt="Explore shows a grid of profiles to browse"></div>
+          <div class="feature-copy">
+            <h3>Explore</h3>
+            <p>Browse profiles and choose someone you’d like to meet.</p>
           </div>
-          <div class="download-actions">
-            <!-- TODO: 替换为真实应用商店下载链接 -->
-            <a class="btn btn-store" href="https://play.google.com/store/apps/details?id=com.myapp.chatstar"
-              rel="noopener">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M4 2.6c0-.9 1-1.5 1.8-1L19.2 9c.8.5.8 1.6 0 2.1L5.8 18.6c-.8.5-1.8-.1-1.8-1V2.6Z"
-                  transform="translate(1 1)" />
-              </svg>
-              <span class="store-label"><small>GET IT ON</small>Google Play</span>
-            </a>
-            <!-- TODO: 替换为真实应用商店下载链接 -->
-            <a class="btn btn-store-ghost" href="#" rel="noopener">
-              <svg width="18" height="20" viewBox="0 0 18 20" fill="currentColor" aria-hidden="true">
-                <path
-                  d="M12.7 5.3c.9-1.1 1.5-2.6 1.3-4.1-1.4.1-3 .9-4 2-.8.9-1.5 2.4-1.3 3.9 1.6.1 3.1-.8 4-1.8Zm4.3 10.6c-.4 1-1.2 2.2-2.1 2.2-.9 0-1.6-.7-2.9-.7-1.3 0-2 .7-2.8.7-1 0-2-1.1-2.6-2.2-1.6-2.7-1.2-6.7 1.1-7.9 1-.6 2.3-.5 3.1 0 .7.4 1.7.7 2.8.7 1 0 2-.3 2.8-.7.9-.6 2.2-.6 3.2.2-.8.9-1.6 2.3-1.6 3.8 0 1.7.9 3.2 2 4.1-.4.3-.7.5-.9.8Z"
-                  transform="translate(-1.5 1)" />
-              </svg>
-              <span class="store-label"><small>DOWNLOAD ON THE</small>App Store</span>
-            </a>
+        </article>
+        <article class="feature match">
+          <div class="feature-visual"><img src="static/picture/app/match.webp" width="600" height="1222" loading="lazy"
+              decoding="async" alt="Match screen with a Start Fast Match button"></div>
+          <div class="feature-copy">
+            <h3>Random Match</h3>
+            <p>Tap to find someone new to talk to.</p>
           </div>
-        </div>
+        </article>
+        <article class="feature video">
+          <div class="feature-visual"><img src="static/picture/app/video-call.webp" width="600" height="1222"
+              loading="lazy" decoding="async" alt="One-to-one video call with a small self-view and call controls">
+          </div>
+          <div class="feature-copy">
+            <h3>Video Call</h3>
+            <p>Say hello face to face in a one-to-one video call.</p>
+          </div>
+        </article>
+        <article class="feature chat">
+          <div class="feature-visual"><img src="static/picture/app/chat.webp" width="600" height="1222" loading="lazy"
+              decoding="async" alt="Chats screen showing the conversation list"></div>
+          <div class="feature-copy">
+            <h3>Chat</h3>
+            <p>Send a message and keep the conversation going.</p>
+          </div>
+        </article>
       </div>
     </section>
 
+    <section class="preview" id="preview" aria-labelledby="preview-title">
+      <div class="wrap preview-grid">
+        <div>
+          <h2 id="preview-title">See ChatStar in action.</h2>
+          <p>Take a 20-second look at Explore, Random Match, Video Call, and Chat.</p>
+        </div>
+        <video controls playsinline preload="none" width="1920" height="1080"
+          poster="static/picture/app/feature-graphic.webp" aria-labelledby="preview-title">
+          <source src="static/picture/app/chatstar-promo.mp4" type="video/mp4">
+          <a href="static/picture/app/chatstar-promo.mp4">Download the ChatStar preview</a>
+        </video>
+      </div>
+    </section>
+
+    <section class="section wrap support-grid" id="about" aria-labelledby="safety-title">
+      <div>
+        <h2 id="safety-title">Safety and support</h2>
+        <p>Learn about our community rules, how to report a concern, and how to manage your account.</p>
+      </div>
+      <ul class="support-links">
+        <li><a href="child_safety.html">Child Safety Policy <span aria-hidden="true">↗</span></a></li>
+        <li><a href="delete_account.html">Delete your account <span aria-hidden="true">↗</span></a></li>
+        <li><a href="mailto:nilingqi623@gmail.com">Email ChatStar support <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </section>
+
+    <section class="download wrap" id="download" aria-labelledby="download-title">
+      <div class="download-inner">
+        <img src="static/picture/logo.webp" width="80" height="80" loading="lazy" alt="">
+        <div>
+          <h2 id="download-title">Get ChatStar on Google Play</h2>
+          <p>Meet new people through text and video chat. Download ChatStar from Google Play and start connecting today.
+          </p><a class="button button-primary download-button"
+            href="https://play.google.com/store/apps/details?id=com.chatstar.kekiki" target="_blank"
+            rel="noopener">Download on Google Play <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-top">
-        <div class="footer-brand">
-          <a href="index.html" aria-label="Chatstar home">
-            <img src="static/picture/logo.webp" alt="Chatstar logo" width="512" height="512">
-            <span class="footer-brand-name">Chatstar</span>
-          </a>
-          <p>Connect with global friends through live video.</p>
-        </div>
-        <nav class="footer-nav" aria-label="Footer navigation">
-          <a href="index.html">Home</a>
-          <a href="#about">About</a>
-          <a href="privacy_policy.html">Privacy Policy</a>
-          <a href="registration.html">Registration Agreement</a>
-          <a href="child_safety.html">Child Safety Policy</a>
-          <a href="#download">Download</a>
-        </nav>
-      </div>
-      <div class="footer-bottom">
-        <p>Copyright &copy; <span data-year>2026</span> Chatstar. All rights reserved.</p>
-      </div>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>© ChatStar</p>
+      <nav aria-label="Policies">
+        <a href="privacy_policy.html">Privacy Policy</a>
+        <a href="registration.html">Registration Agreement</a>
+        <a href="child_safety.html">Child Safety Policy</a>
+      </nav>
     </div>
   </footer>
-
-  <script src="js/main.js"></script>
+  <script src="https://trtc.io/knocket-sdk/sdk.js?identifier=e0812a94a2105cbafa&amp;v=1791596365273" async></script>
 </body>
 
 </html>
