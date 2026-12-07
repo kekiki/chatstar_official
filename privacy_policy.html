@@ -42,16 +42,15 @@
   <main class="legal">
     <div class="container legal-inner">
       <h1>Privacy Policy</h1>
-      <p class="legal-meta">Last updated: November 20, 2026</p>
+      <p class="legal-meta">Last updated: December 7, 2026</p>
 
       <p>This Privacy Policy explains how ChatStar (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) collects, uses,
         shares, retains, and protects your personal information when you use our website and mobile application
-        (collectively, the &quot;Service&quot;). By using the Service, you agree to the practices described in this
-        policy.</p>
+        (collectively, the &quot;Service&quot;).</p>
 
       <h2>1. Who We Are</h2>
-      <p>The Service is developed and operated by an individual developer under the developer name &quot;ChatStar&quot;.
-        If you have any privacy question or request, you can contact us at <a
+      <p>Ni Lingqi operates the Service and is responsible for processing your personal information under the name
+        &quot;ChatStar&quot;. For privacy questions or requests, contact the ChatStar team at <a
           href="mailto:nilingqi623@gmail.com">nilingqi623@gmail.com</a>. This policy, together with our <a
           href="registration.html">Registration Agreement</a> and <a href="child_safety.html">Child Safety Policy</a>,
         governs your use of the Service.</p>
@@ -65,12 +64,17 @@
         <li><strong>Information you provide:</strong> account details (Google account details when you use Google
           Sign-In, nickname, avatar, profile description, and any date of birth or age declaration), the profile media
           and content you choose to upload, and messages you send to other users.</li>
+        <li><strong>Host applications and payouts:</strong> your country or region, languages, contact email and
+          declaration that you are at least 18. If initially approved, we record the agreement version, its content
+          identifier, the accepting account and acceptance time. At payout setup we collect your PayPal email. We keep
+          earnings, adjustments, statements and payment records, including payment references and recorded fees.</li>
         <li><strong>Photos, videos, and audio:</strong> profile media you upload, content you publish, and your camera
           and microphone streams during live video or voice sessions.</li>
         <li><strong>Information collected automatically in the Android app:</strong> device ID and device model,
           operating system and app version, IP address and country derived from IP address at account creation, Google
-          Play Install Referrer data, Firebase Analytics events, notification tokens, and crash or diagnostic
-          information where provided by the app or its service providers.</li>
+          Play Install Referrer data, and crash or diagnostic information where provided by the app or its service
+          providers. If you allow Android notifications, the app registers a Firebase Cloud Messaging (FCM) push token
+          and associates it with your signed-in account and session.</li>
         <li><strong>App activity:</strong> information about your activity in the Service, such as accounts you follow
           or block, content you report, and live sessions you join.</li>
         <li><strong>Information from third parties:</strong> when you choose Google Sign-In in the Android app, Google
@@ -84,7 +88,7 @@
       <h2>3. Website Practices</h2>
       <p>Our website provides informational pages and links to Google Play. The account-deletion page collects the
         numeric account ID and password only when you submit its form; it sends them to the deletion service described
-        on that page. The website does not use the Android app’s Firebase Analytics, Firebase Messaging, Google Sign-In,
+        on that page. The website does not use the Android app’s Firebase Cloud Messaging, Google Sign-In,
         Google Play Billing, or Install Referrer integrations.</p>
 
       <h2>4. How We Use Your Information</h2>
@@ -96,7 +100,11 @@
           content moderation.</li>
         <li>To improve, personalize, and optimize the Service, including by measuring feature performance and diagnosing
           crashes.</li>
-        <li>To communicate with you about your account, updates, safety notices, and service changes.</li>
+        <li>To deliver chat and incoming-call notifications and communicate with you about your account, updates, safety
+          notices, and service changes.</li>
+        <li>To provide automated replies in certain chat features.</li>
+        <li>To review host applications, record agreement acceptance, verify payout details, settle host earnings and
+          handle statement and payment questions.</li>
         <li>To comply with our legal obligations and enforce our agreements.</li>
       </ul>
 
@@ -110,11 +118,17 @@
         share information only with:</p>
       <ul>
         <li><strong>Service providers:</strong> providers that support hosting and storage (including Cloudflare R2),
-          Firebase Analytics and Firebase Cloud Messaging, Google Sign-In and Google Play Billing, translation when you
-          use that feature, and other technical operations.</li>
+          Google Sign-In and Google Play Billing, translation when you use that feature, and other technical operations.</li>
+        <li><strong>Firebase Cloud Messaging:</strong> to deliver Android push notifications, we send Google a push
+          token and delivery data, including the notification type and relevant account, session, and message or call
+          identifiers. We do not send chat message text or live-call audio or video through FCM.</li>
+        <li><strong>Automated replies:</strong> for chats that offer automated replies, we share your current input and
+          relevant recent chat text with service providers to generate the reply.</li>
         <li><strong>Authorities and hotlines:</strong> law enforcement, child-safety hotlines, and other authorities
           where required by law or to protect the safety of our users, including reports concerning child sexual
           exploitation and abuse where legally required.</li>
+        <li><strong>PayPal:</strong> when we pay host earnings, we provide the information needed to process the
+          payment, such as the recipient's PayPal email and payment amount.</li>
         <li><strong>Other users:</strong> only to the extent you choose to share content with them, or where necessary
           to operate a feature you initiated (for example, delivering a call request).</li>
         <li><strong>Business transfers:</strong> a successor in the event of a merger, acquisition, or sale of assets.
@@ -129,10 +143,11 @@
         records that must be retained until they can be securely removed or the legal need ends.</p>
       <p><strong>Account deletion:</strong> you can delete your account in the app under <em>Settings &gt; Delete
           Account</em>, use the <a href="delete_account.html">web deletion form</a> if you have an account password, or
-        email <a href="mailto:nilingqi623@gmail.com">nilingqi623@gmail.com</a> for help if you are passwordless. The
-        backend deletion flow explicitly removes the account and directly associated chat messages, calls, task records,
+        email the ChatStar team at <a href="mailto:nilingqi623@gmail.com">nilingqi623@gmail.com</a> for help if you are
+        passwordless. The backend deletion flow explicitly removes the account and directly associated chat messages, calls, task records,
         and user reports. Other linked records, stored media, third-party records, and legally retained records may
-        require separate handling and are not represented as an exhaustive or immediate purge.</p>
+        require separate handling and are not represented as an exhaustive or immediate purge. Host agreement
+        acceptance and settlement records may be retained where needed for outstanding payments, accounting or disputes.</p>
 
       <h2>8. Data Security</h2>
       <p>We use encryption in transit (TLS), encryption at rest for sensitive data, access controls, and organizational
@@ -144,18 +159,18 @@
       <p>Depending on your jurisdiction, you may have the right to access, correct, delete, or export your personal
         information, to object to or restrict certain processing, and to withdraw consent at any time without affecting
         the lawfulness of processing based on consent before its withdrawal. You can exercise these rights through
-        in-app settings or by contacting us at <a href="mailto:nilingqi623@gmail.com">nilingqi623@gmail.com</a>. We
+        in-app settings or by contacting the ChatStar team at
+        <a href="mailto:nilingqi623@gmail.com">nilingqi623@gmail.com</a>. We
         respond to verified requests within the period required by applicable law.</p>
-      <p>You can also control certain choices in the app, such as your profile visibility, who can contact you,
-        notification preferences, and whether you receive personalized recommendations. If you are a resident of the
-        EEA, UK, or California, additional statutory rights may apply, including the California right to opt out of the
+      <p>You can block individual users in the app and turn off push notifications through Android system settings.
+        If you are a resident of the EEA, UK, or California, additional statutory rights may apply, including the California right to opt out of the
         sale or sharing of personal information &mdash; and because we do not sell or share your personal information as
         defined by that law, no further opt-out is required.</p>
 
       <h2>10. Permissions</h2>
       <p>The app requests the following permissions only when needed for the corresponding features:
         <strong>camera</strong> and <strong>microphone</strong> (to join live video or voice sessions; a black screen or
-        mute is used until you enable them), <strong>notifications</strong> (to deliver calls and safety notices), and
+        mute is used until you enable them), <strong>notifications</strong> (for chats, incoming calls, and service notices), and
         <strong>photo/media access</strong> (to upload profile pictures and content you choose to share). You may
         decline any permission, and the related features will be unavailable but the rest of the Service will keep
         working.
@@ -176,14 +191,13 @@
       <h2>13. Changes to This Policy</h2>
       <p>We may update this Privacy Policy from time to time. We will notify you of material changes through the Service
         (for example, an in-app notice) or by other means before the change takes effect, and we will update the
-        &quot;Last updated&quot; date above. Your continued use of the Service after the effective date constitutes
-        acceptance of the updated policy.</p>
+        &quot;Last updated&quot; date above. If a change requires your consent under applicable law, we will seek it
+        as required.</p>
 
       <h2>14. Contact Us</h2>
-      <p>If you have questions about this Privacy Policy or how we handle your personal information, contact us at <a
-          href="mailto:nilingqi623@gmail.com">nilingqi623@gmail.com</a>. Privacy questions from users in the EEA, UK, or
-        other jurisdictions with statutory response requirements are handled by our privacy team and answered within the
-        statutory deadlines.</p>
+      <p>If you have questions about this Privacy Policy or how we handle your personal information, contact the
+        ChatStar team at <a href="mailto:nilingqi623@gmail.com">nilingqi623@gmail.com</a>. We respond to verified
+        requests within the time required by applicable law.</p>
     </div>
   </main>
 

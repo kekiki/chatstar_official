@@ -1,0 +1,20 @@
+ChatStar Host Cooperation Agreement
+Version v1 · English
+
+1. Parties and application
+This agreement is between Ni Lingqi, acting in a personal capacity as the operator of the ChatStar app and the party responsible for paying the host, and you, the host applying through your own ChatStar account. You must be at least 18 to apply. Applying does not mean that you have been approved or that you can accept paid sessions. You can preview these terms before applying. If you pass the initial review, you can accept this specific version in the app. You must then provide your own PayPal email. Paid hosting begins only after verification and activation. Once activated, you decide when to go online and whether to accept or decline each new call request. There are no fixed shifts or minimum online hours.
+
+2. Eligible earnings
+Your share is 50% of the USD accounting value of diamonds actually spent on eligible, confirmed live calls with a real host. Call passes, the first segment of a matched call, and unconfirmed call charges do not earn a share. Your share for eligible gifts is 50% of the USD accounting value of the gift's diamond price actually charged, including the quantity sent. Free or bonus diamonds spent on an otherwise eligible call or gift count the same as purchased diamonds. The share is not calculated from the user's top-up amount. Diamonds are a unit used to account for activity, not cash or a withdrawable balance.
+
+3. USD accounting and adjustments
+Eligible activity is converted to USD using the diamonds-per-USD accounting rate recorded for the transaction. Later rate changes do not change earnings already recorded at an earlier rate. Only confirmed earnings are included in settlement. If a qualifying charge is later refunded or reversed, the corresponding share is recorded separately as an adjustment. Previously issued statements are not rewritten.
+
+4. Monthly statements and PayPal payments
+Monthly statements are issued on the 1st for eligible earnings through the end of the prior month, including any amount carried over. Payment is due by the 10th of the month in which the statement is issued. These dates use UTC+8. A regular statement is issued only when the unbilled amount is at least USD 10 before fees; a smaller amount carries forward. Payments are made outside the app in USD to your verified PayPal account. You bear the actual PayPal fee charged for receiving the payment. A fee already withheld by PayPal is not deducted again. You can see your earnings, statements and payment status in the app.
+
+5. Ending the cooperation and final settlement
+You can request to end hosting in the app. New paid calls and gifts stop when the exit is recorded. An eligible call already in progress can still be settled under the original rules. After outstanding calls and adjustments have been checked, we issue a final statement for the positive amount not yet on a statement. The regular USD 10 minimum does not apply. Statements already issued continue to be handled separately. The final payment is due by the 10th of the month following the exit request (UTC+8). If a payment cannot be completed, or the receiving fee could consume the full payment, we will contact you by email to resolve it. An amount still owed is not forfeited or marked paid while unresolved.
+
+6. Application data, acceptance and questions
+The app uses your declared eligibility, country or region, languages and contact email to review your application and contact you. Do not submit identity documents or PayPal details in the application form. After initial approval, the app records your account, the exact agreement version and the time when you actively accept it. PayPal information is collected only at payout setup, for verification and payment. The agreement page is public; your application, PayPal email and acceptance record are not. For questions about the agreement, your statement, or a payment, contact nilingqi623@gmail.com. This is a contact address, not a PayPal payment address.
