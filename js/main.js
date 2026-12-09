@@ -1,4 +1,4 @@
-/* Chatstar - site interactions */
+/* ChatStar - site interactions */
 (function () {
   'use strict';
 
