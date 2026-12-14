@@ -42,7 +42,7 @@
   <main class="legal">
     <div class="container legal-inner">
       <h1>Privacy Policy</h1>
-      <p class="legal-meta">Last updated: December 9, 2026</p>
+      <p class="legal-meta">Last updated: December 14, 2026</p>
 
       <p>This Privacy Policy explains how ChatStar (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) collects, uses,
         shares, retains, and protects your personal information when you use our website and mobile application
@@ -51,19 +51,19 @@
       <h2>1. Who We Are</h2>
       <p>Ni Lingqi operates the Service and is responsible for processing your personal information under the name
         &quot;ChatStar&quot;. For privacy questions or requests, contact the ChatStar team at <a
-          href="mailto:nilingqi623@gmail.com">nilingqi623@gmail.com</a>. This policy, together with our <a
-          href="registration.html">Registration Agreement</a> and <a href="child_safety.html">Child Safety Policy</a>,
-        governs your use of the Service.</p>
+          href="mailto:nilingqi623@gmail.com">nilingqi623@gmail.com</a>. Our <a href="registration.html">Registration
+          Agreement</a> sets out the terms of use, and our <a href="child_safety.html">Child Safety Policy</a> explains
+        our child-safety rules and reporting process.</p>
 
       <h2>2. Information We Collect</h2>
-      <p><strong>Android app:</strong> The Android app is distributed only through Google Play and is available only to
+      <p><strong>Android app:</strong> The Android app is distributed through Google Play and is intended only for
         users aged 18 and above. The disclosures below describe the Android implementation and the
         separate website practices noted in Section 3.</p>
       <p>We collect the following categories of information:</p>
       <ul>
-        <li><strong>Information you provide:</strong> account details (Google account details when you use Google
-          Sign-In, nickname, avatar, profile description, and any date of birth or age declaration), the profile media
-          and content you choose to upload, and messages you send to other users.</li>
+        <li><strong>Account and profile information:</strong> your ChatStar account ID, credentials if you set a
+          password, and information you choose to add to your profile, such as your nickname, avatar, description,
+          gender, country, and date of birth. We also collect the profile media you upload and messages you send.</li>
         <li><strong>Photos, videos, and audio:</strong> profile media you upload, content you publish, and your camera
           and microphone streams during live video or voice sessions.</li>
         <li><strong>Information collected automatically in the Android app:</strong> device ID and device model,
@@ -72,11 +72,14 @@
           providers. If you allow Android notifications, the app registers a Firebase Cloud Messaging (FCM) push token
           and associates it with your signed-in account and session.</li>
         <li><strong>App activity:</strong> information about your activity in the Service, such as accounts you follow
-          or block, content you report, and live sessions you join.</li>
+          or block, reports you submit, and call records such as participants, time, and duration.</li>
+        <li><strong>Android account recovery:</strong> when a passkey is set up for recovery, we receive the credential
+          ID and public key and use them to verify recovery requests. We do not receive the passkey’s private key.</li>
         <li><strong>Information from third parties:</strong> when you choose Google Sign-In in the Android app, Google
           provides the account identifier, email address, display name, profile picture, and access token needed to sign
-          you in. Google Play provides billing confirmation when you make a purchase. We do not receive or store your
-          full payment card details.</li>
+          you in. When you make a purchase, we process Google Play transaction details such as product and order
+          identifiers and purchase tokens to verify and fulfill purchases and handle refunds. We do not receive or
+          store your full payment card details.</li>
       </ul>
       <p>We do not collect your precise GPS location. Location-based features, if any, rely only on coarse, IP-derived
         location.</p>
@@ -89,16 +92,18 @@
 
       <h2>4. How We Use Your Information</h2>
       <ul>
-        <li>To create and manage your account and authenticate you.</li>
+        <li>To create, manage, secure, and help you recover your account.</li>
         <li>To connect you with other users and deliver live video and voice sessions.</li>
-        <li>To apply the Android app’s 18+ age screen using the self-declared date of birth signal.</li>
+        <li>To display profile information, including age derived from a date of birth when provided, and to
+          investigate reports of suspected underage use.</li>
         <li>To detect, prevent, and address abuse, fraud, policy violations, and harm to our users, including through
           content moderation.</li>
         <li>To improve, personalize, and optimize the Service, including by measuring feature performance and diagnosing
           crashes.</li>
         <li>To deliver chat and incoming-call notifications and communicate with you about your account, updates, safety
           notices, and service changes.</li>
-        <li>To provide automated replies in certain chat features.</li>
+        <li>To verify purchases, grant in-app benefits, and resolve payment disputes or refunds.</li>
+        <li>To translate text on request and provide automated messages or replies in certain chat features.</li>
         <li>To comply with our legal obligations and enforce our agreements.</li>
       </ul>
 
@@ -112,41 +117,47 @@
         share information only with:</p>
       <ul>
         <li><strong>Service providers:</strong> providers that support hosting and storage (including Cloudflare R2),
-          Google Sign-In and Google Play Billing, translation when you use that feature, and other technical operations.</li>
+          Google Sign-In and Google Play Billing, live audio and video delivery, and other technical operations.
+          When you request a translation, we send the selected text and target language to our translation provider.</li>
         <li><strong>Firebase Cloud Messaging:</strong> to deliver Android push notifications, we send Google a push
           token and delivery data, including the notification type and relevant account, session, and message or call
           identifiers. For chat notifications, we may also send Google the sender's display name and a short
           excerpt of a text message or the type of media message. We do not send chat media files
           or live-call audio or video through FCM.</li>
-        <li><strong>Automated replies:</strong> for chats that offer automated replies, we share your current input and
-          relevant recent chat text with service providers to generate the reply.</li>
+        <li><strong>Automated replies:</strong> in chats with AI-generated replies, we may send your current input and
+          relevant recent chat text to our AI service provider to generate a reply.</li>
         <li><strong>Authorities and hotlines:</strong> law enforcement, child-safety hotlines, and other authorities
           where required by law or to protect the safety of our users, including reports concerning child sexual
           exploitation and abuse where legally required.</li>
-        <li><strong>Other users:</strong> only to the extent you choose to share content with them, or where necessary
-          to operate a feature you initiated (for example, delivering a call request).</li>
+        <li><strong>Other users:</strong> other users can see information shown on your profile. When you message or
+          call someone, we deliver the message, media, or call to the intended recipient.</li>
         <li><strong>Business transfers:</strong> a successor in the event of a merger, acquisition, or sale of assets.
         </li>
       </ul>
 
-      <h2>7. Data Retention and Deletion</h2>
-      <p>We retain information only as long as reasonably necessary for the purposes described in this policy, including
-        providing the Service, security and fraud prevention, safety investigations, dispute resolution, accounting,
-        tax, legal claims, and other legal obligations. Retention depends on the type of record and the circumstances;
-        we do not promise a fixed period for every category. After deletion, residual copies may remain in backups or
-        records that must be retained until they can be securely removed or the legal need ends.</p>
-      <p><strong>Account deletion:</strong> you can delete your account in the app under <em>Settings &gt; Delete
-          Account</em>, use the <a href="delete_account.html">web deletion form</a> if you have an account password, or
-        email the ChatStar team at <a href="mailto:nilingqi623@gmail.com">nilingqi623@gmail.com</a> for help if you are
-        passwordless. The backend deletion flow explicitly removes the account and directly associated chat messages, calls, task records,
-        and user reports. Other linked records, stored media, third-party records, and legally retained records may
-        require separate handling and are not represented as an exhaustive or immediate purge.</p>
+      <h2 id="data-retention-and-deletion">7. Data Retention and Deletion</h2>
+      <p><strong>How to delete your account:</strong> in the app, go to <em>Settings &gt; Delete Account</em>.
+        Outside the app, use the <a href="delete_account.html">ChatStar account deletion page</a>. If your account has
+        no password or you cannot use the form, email <a href="mailto:nilingqi623@gmail.com">nilingqi623@gmail.com</a>
+        to request deletion. Include your ChatStar account ID if known, but never send your password by email.
+        We may need to verify that the account is yours.</p>
+      <p><strong>What account deletion covers:</strong> a request to delete your account includes a request to delete
+        its associated personal data. Account deletion is permanent, not deactivation. The automatic process removes
+        your account and its associated chat messages, call records, task records, and user reports from our database,
+        and revokes the account’s Android recovery credential. This step does not automatically erase uploaded media
+        files or copies held by service providers, which require separate handling. You can contact us at the address
+        above to ask about the status of your request or the deletion of specific data.</p>
+      <p><strong>What may be retained:</strong> retention depends on the kind of record and why it is needed. For
+        example, we may retain transaction records for refunds, chargebacks, accounting, or tax; records needed to
+        prevent fraud or investigate abuse; and records we must preserve by law or for legal claims. These records may
+        be kept for as long as the applicable purpose or obligation requires. Residual copies may also remain until
+        the relevant backups expire or are securely overwritten.</p>
 
       <h2>8. Data Security</h2>
-      <p>We use encryption in transit (TLS), encryption at rest for sensitive data, access controls, and organizational
-        measures to protect your data. Access to personal information is limited to personnel and vendors who need it to
-        perform their functions. However, no method of transmission or storage is 100% secure, and we cannot guarantee
-        absolute security.</p>
+      <p>We use HTTPS to protect data sent between your device and our website or APIs. If you set an account password,
+        we store a password hash rather than the password itself. We use access controls to limit access to personal
+        information to personnel and service providers who need it for their work. No method of transmission or storage
+        is completely secure.</p>
 
       <h2>9. Your Rights and Choices</h2>
       <p>Depending on your jurisdiction, you may have the right to access, correct, delete, or export your personal
@@ -170,11 +181,11 @@
       </p>
 
       <h2>11. Children's Privacy</h2>
-      <p>Every feature of the Android app is restricted to users aged 18 and above. A date of birth entered at sign-in
-        or registration is a self-declared age-screening signal; it does not verify identity or age. We do not knowingly
-        permit children to use the Android app. If we learn that a child is using it, we may restrict or remove the
-        account and handle the information as required by applicable law. See our <a href="child_safety.html">Child
-          Safety Policy</a> for CSAE, CSAM, and reporting rules.</p>
+      <p>The Android app is intended only for users aged 18 and above. A date of birth a user adds to their profile
+        is self-reported and is not age or identity verification. If you believe someone under 18 is using ChatStar,
+        report the account in the app or contact us at <a href="mailto:nilingqi623@gmail.com">nilingqi623@gmail.com</a>.
+        If we learn that a user is under 18, we may restrict or remove the account and handle the information as
+        required by applicable law. See our <a href="child_safety.html">Child Safety Policy</a> for reporting options.</p>
 
       <h2>12. International Data Transfers</h2>
       <p>We operate globally, and your information may be transferred to and processed in countries other than your own.
