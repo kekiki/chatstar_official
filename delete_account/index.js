@@ -3,7 +3,8 @@ var requestUrl = 'https://api.chatstarapp.xyz/api/user/deleteAccountWithAccountP
 var isSubmitting = false;
 
 function toggleDeleteButton(input) {
-    var deleteButton = document.querySelector('#account_input img');
+    var deleteButton = document.querySelector('#account_input .input-action') ||
+        document.querySelector('#account_input img');
     if (input.value) {
         deleteButton.style.display = 'block';
     } else {
@@ -16,14 +17,21 @@ function deleteInput(button) {
     input.value = '';
     button.style.display = 'none';
 }
-function onTogglePasswordShow(img) {
+function onTogglePasswordShow(button) {
     var input = document.querySelector('#password_input input');
+    var img = button && button.querySelector ? button.querySelector('img') : button;
     if (passwordShow) {
         img.setAttribute('src', 'delete_account/assets/eye_off.webp');
         input.setAttribute('type', 'password');
+        if (button && button.setAttribute) {
+            button.setAttribute('aria-label', 'Show password');
+        }
     } else {
         img.setAttribute('src', 'delete_account/assets/eye_on.webp');
         input.setAttribute('type', 'text');
+        if (button && button.setAttribute) {
+            button.setAttribute('aria-label', 'Hide password');
+        }
     }
     passwordShow = !passwordShow;
 }

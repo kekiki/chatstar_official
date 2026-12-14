@@ -1,57 +1,95 @@
+<!doctype html>
 <html lang="en">
 
 <head>
-	<title>Delete Account</title>
-	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-	<meta name="viewport" content="width=device-width,user-scalable=no,initial-scale=1,maximum-scale=1,minimum-scale=1">
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#f5f2fb">
+	<meta name="description" content="Verify your account details to permanently delete your ChatStar account.">
+	<title>Delete Account | ChatStar</title>
 	<link rel="stylesheet" type="text/css" href="delete_account/index.css">
 	<script src="delete_account/lib/axios.min.js"></script>
 	<script src="delete_account/index.js"></script>
-
 </head>
 
 <body>
-	<div id="nav_bar">
-		<div>Delete account</div>
-	</div>
-	<div style="padding-top: 54px; text-align: center; color: rgba(34, 34, 34, 0.55); font-size: 12px;">Last updated:
-		December 7, 2026</div>
-	<div id="content-container">
-		<div id="warning">
-			<img src="delete_account/assets/warning.webp" />
-			<div>Deleting your ChatStar account is permanent. You will lose access to your profile and any remaining
-				in-app balance or benefits tied to the account.</div>
-		</div>
-		<div id="logo"><img src="delete_account/assets/logo.webp" /></div>
-		<div id="app_name">ChatStar</div>
-		<div id="account_tip">Account ID:</div>
-		<div id="account_input">
-			<input type="text" name="username" placeholder="Please enter your account ID"
-				oninput="toggleDeleteButton(this)">
-			<img src="delete_account/assets/close.webp" onclick="deleteInput(this);" />
-		</div>
-		<div id="password_tip">Account password:</div>
-		<div id="password_input">
-			<input type="password" name="password" placeholder="Please enter your password">
-			<img src="delete_account/assets/eye_off.webp" onclick="onTogglePasswordShow(this)" />
-		</div>
-		<div id="desc">
-			<p>Enter your numeric account ID and the password currently set on your account. The form verifies the
-				password hash before deleting the account.</p>
-			<p>If you signed in without a password or cannot use this form, email the ChatStar team at <a
-					href="mailto:nilingqi623@gmail.com">nilingqi623@gmail.com</a> with your account ID and explain that
-				you need account deletion. Never email your password.</p>
-			<p>Deletion removes the account record and the chat messages, calls, task records, and user reports directly
-				associated with it. Some records may need to be retained or handled separately for fraud prevention,
-				safety investigations, chargebacks, tax, or other legal obligations. Deletion of stored media and
-				third-party records may not be immediate or exhaustive. We do not promise a fixed deletion or
-				backup-erasure period. See our <a href="privacy_policy.html">Privacy Policy</a> for more on data
-				retention.</p>
-		</div>
-		<div id="submit-box">
-			<button onclick="onSubmit()">Delete account</button>
-		</div>
-	</div>
+	<header id="nav_bar">
+		<a class="nav-brand" href="index.html" aria-label="ChatStar home">
+			<img src="static/picture/logo.webp" alt="" width="32" height="32">
+			<span>ChatStar</span>
+		</a>
+		<div class="nav-title">Delete account</div>
+		<a class="nav-back" href="index.html">Back to ChatStar <span aria-hidden="true">↗</span></a>
+	</header>
+
+	<main class="page">
+		<header class="page-intro">
+			<p class="eyebrow">ACCOUNT SETTINGS</p>
+			<h1>Delete your account</h1>
+			<p>Review the information below, then verify your account to permanently remove it.</p>
+			<p class="updated">Last updated: December 7, 2026</p>
+		</header>
+
+		<section id="content-container" aria-labelledby="form-title">
+			<div class="side-panel">
+				<div id="warning" role="note">
+					<img src="delete_account/assets/warning.webp" alt="">
+					<div>
+						<strong>Deletion is permanent</strong>
+						<span>You will lose access to your profile and any remaining in-app balance or benefits tied to the account.</span>
+					</div>
+				</div>
+				<div class="brand-lockup">
+					<div id="logo"><img src="delete_account/assets/logo.webp" alt="ChatStar"></div>
+					<div id="app_name">ChatStar</div>
+					<p>Thanks for being part of our community.</p>
+				</div>
+			</div>
+
+			<div class="form-panel">
+				<div class="form-heading">
+					<span class="step-label">SECURE VERIFICATION</span>
+					<h2 id="form-title">Verify your account</h2>
+					<p>Enter the account ID and password currently set on your account. We use them only to verify the deletion request.</p>
+				</div>
+
+				<form id="delete-form" onsubmit="event.preventDefault(); onSubmit();">
+					<div class="field">
+						<label id="account_tip" for="account-id">Account ID</label>
+						<div id="account_input" class="input-wrap">
+							<input id="account-id" type="text" name="username" inputmode="numeric" autocomplete="username"
+								placeholder="Enter your numeric account ID" aria-describedby="account-help"
+								oninput="toggleDeleteButton(this)">
+							<button class="input-action" type="button" aria-label="Clear account ID" onclick="deleteInput(this);">
+								<img src="delete_account/assets/close.webp" alt="">
+							</button>
+						</div>
+						<p id="account-help" class="field-help">Your numeric ID is shown in your ChatStar profile.</p>
+					</div>
+
+					<div class="field">
+						<label id="password_tip" for="account-password">Account password</label>
+						<div id="password_input" class="input-wrap">
+							<input id="account-password" type="password" name="password" autocomplete="current-password"
+								placeholder="Enter your account password">
+							<button class="input-action" type="button" aria-label="Show password" onclick="onTogglePasswordShow(this)">
+								<img src="delete_account/assets/eye_off.webp" alt="">
+							</button>
+						</div>
+					</div>
+
+					<div id="desc">
+						<p>If you signed in without a password or cannot use this form, email <a href="mailto:nilingqi623@gmail.com">nilingqi623@gmail.com</a> with your account ID. Never email your password.</p>
+						<p>Deletion removes the account record and the chat messages, calls, task records, and user reports directly associated with it. Some records may need to be retained or handled separately for fraud prevention, safety investigations, chargebacks, tax, or other legal obligations. See our <a href="privacy_policy.html">Privacy Policy</a> for more on data retention.</p>
+					</div>
+
+					<div id="submit-box">
+						<button type="submit">Delete account</button>
+					</div>
+				</form>
+			</div>
+		</section>
+	</main>
 </body>
 
 </html>
